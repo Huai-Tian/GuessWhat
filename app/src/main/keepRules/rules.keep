@@ -1,0 +1,2 @@
+# Keep TileServices and ShizukuProvider (already kept via Manifest)
+# No UserService reflection entry points needed when using direct ShizukuBinderWrapper.

@@ -1,0 +1,12 @@
+[versions]
+agp = "9.5.3"
+shizuku = "13.1.5"
+junit = "4.13.2"
+
+[libraries]
+shizuku-api = { module = "dev.rikka.shizuku:api", version.ref = "shizuku" }
+shizuku-provider = { module = "dev.rikka.shizuku:provider", version.ref = "shizuku" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }

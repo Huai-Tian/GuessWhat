@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Behave Yourself</string>
+    <string name="tile_camera_label">Camera</string>
+    <string name="tile_mic_label">Microphone</string>
+    <string name="tile_state_enabled">Enabled</string>
+    <string name="tile_state_disabled">Disabled</string>
+    <string name="tile_state_unauthorized">Unauthorized</string>
+</resources>

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">管好自己</string>
+    <string name="tile_camera_label">摄像头</string>
+    <string name="tile_mic_label">麦克风</string>
+    <string name="tile_state_enabled">已启用</string>
+    <string name="tile_state_disabled">已禁用</string>
+    <string name="tile_state_unauthorized">未授权</string>
+</resources>
