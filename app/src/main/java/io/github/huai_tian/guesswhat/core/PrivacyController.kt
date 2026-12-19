@@ -1,4 +1,4 @@
-package io.github.huai_tian.behaveyourself.core
+package io.github.huai_tian.guesswhat.core
 
 import java.util.EnumMap
 import java.util.concurrent.CompletableFuture
@@ -426,7 +426,7 @@ class PrivacyController(
 
     companion object {
         private val defaultIoExecutor: Executor = Executors.newFixedThreadPool(2) { runnable ->
-            Thread(runnable, "BehavePrivacyIO").apply { isDaemon = true }
+            Thread(runnable, "GuessWhatPrivacyIO").apply { isDaemon = true }
         }
 
         @Volatile

@@ -1,16 +1,16 @@
-package io.github.huai_tian.behaveyourself.tile
+package io.github.huai_tian.guesswhat.tile
 
 import android.graphics.drawable.Icon
 import android.os.Handler
 import android.os.Looper
 import android.service.quicksettings.Tile
 import android.service.quicksettings.TileService
-import io.github.huai_tian.behaveyourself.R
-import io.github.huai_tian.behaveyourself.core.PrivacyController
-import io.github.huai_tian.behaveyourself.core.SensorType
-import io.github.huai_tian.behaveyourself.core.TileUiState
-import io.github.huai_tian.behaveyourself.core.ToggleAction
-import io.github.huai_tian.behaveyourself.shizuku.ShizukuShellClient
+import io.github.huai_tian.guesswhat.R
+import io.github.huai_tian.guesswhat.core.PrivacyController
+import io.github.huai_tian.guesswhat.core.SensorType
+import io.github.huai_tian.guesswhat.core.TileUiState
+import io.github.huai_tian.guesswhat.core.ToggleAction
+import io.github.huai_tian.guesswhat.shizuku.ShizukuShellClient
 import rikka.shizuku.Shizuku
 import java.util.concurrent.atomic.AtomicLong
 

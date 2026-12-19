@@ -1,4 +1,4 @@
-# BehaveYourself（管好自己）
+# GuessWhat（不告诉你）
 
 [简体中文](README_ZH.md) | English
 
@@ -8,7 +8,7 @@
 
 Many Android phones hide the system camera and microphone kill-switches deep inside Settings, or only disable them for the main user while leaving cloned apps and work profiles open.
 
-**BehaveYourself** puts two clean switches (**Camera** and **Microphone**) right in your Quick Settings shade:
+**GuessWhat** puts two clean switches (**Camera** and **Microphone**) right in your Quick Settings shade:
 
 - **One-tap global block**: blocks the camera or microphone across **all users** on the phone (including work profiles and cloned/dual apps)
 - **Zero bloat**: no launcher icon, no pages, no settings, no ads, no background service (~200 KB)
@@ -18,7 +18,7 @@ Many Android phones hide the system camera and microphone kill-switches deep ins
 ## How to use
 
 1. Install and start [Shizuku](https://shizuku.rikka.app/)
-2. Install **BehaveYourself** *(there is no home-screen icon — this is intentional)*
+2. Install **GuessWhat** *(there is no home-screen icon — this is intentional)*
 3. Pull down Quick Settings → tap **Edit** → drag **Camera** and **Microphone** into your panel
 4. Tap a tile to grant Shizuku permission, then tap again to toggle
 
@@ -39,6 +39,12 @@ The icon shows whether it is Camera or Microphone; the label shows only three st
 
 - OPPO PGX110 (ColorOS 15 / Android 15, including cloned apps)
 - HONOR SDY-AN00 (MagicOS 7.0 / Android 12)
+
+## Related projects (The Trilogy)
+
+- **GuessWhat（不告诉你）** — This repository
+- **[DoNotComplain（不许抱怨）](https://github.com/Huai-Tian/DoNotComplain)** — Silences in-app "please enable notifications" nags when you turned notifications off
+- **[NotYourJob（不归你管）](https://github.com/Huai-Tian/NotYourJob)** — Break free from system restrictions on app permissions
 
 ## ⚖️ Disclaimer
 

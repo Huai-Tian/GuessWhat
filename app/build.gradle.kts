@@ -3,13 +3,13 @@ plugins {
 }
 
 android {
-    namespace = "io.github.huai_tian.behaveyourself"
+    namespace = "io.github.huai_tian.guesswhat"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "io.github.huai_tian.behaveyourself"
+        applicationId = "io.github.huai_tian.guesswhat"
         minSdk = 31
         targetSdk = 37
         versionCode = 1

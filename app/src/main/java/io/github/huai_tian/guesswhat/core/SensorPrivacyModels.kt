@@ -1,4 +1,4 @@
-package io.github.huai_tian.behaveyourself.core
+package io.github.huai_tian.guesswhat.core
 
 enum class SensorType(val code: Int) {
     MICROPHONE(1),

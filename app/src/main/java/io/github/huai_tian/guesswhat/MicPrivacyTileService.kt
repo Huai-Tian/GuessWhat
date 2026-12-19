@@ -1,7 +1,7 @@
-package io.github.huai_tian.behaveyourself
+package io.github.huai_tian.guesswhat
 
-import io.github.huai_tian.behaveyourself.core.SensorType
-import io.github.huai_tian.behaveyourself.tile.BaseSensorTileService
+import io.github.huai_tian.guesswhat.core.SensorType
+import io.github.huai_tian.guesswhat.tile.BaseSensorTileService
 
 class MicPrivacyTileService : BaseSensorTileService() {
     override val sensorType: SensorType = SensorType.MICROPHONE

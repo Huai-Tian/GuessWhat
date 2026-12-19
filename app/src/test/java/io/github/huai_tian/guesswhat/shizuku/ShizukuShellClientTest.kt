@@ -1,4 +1,4 @@
-package io.github.huai_tian.behaveyourself.shizuku
+package io.github.huai_tian.guesswhat.shizuku
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue

@@ -1,4 +1,4 @@
-package io.github.huai_tian.behaveyourself.shizuku
+package io.github.huai_tian.guesswhat.shizuku
 
 import android.content.pm.PackageManager
 import android.os.Bundle
@@ -6,8 +6,8 @@ import android.os.IBinder
 import android.os.Parcel
 import android.os.ParcelFileDescriptor
 import android.os.ResultReceiver
-import io.github.huai_tian.behaveyourself.core.RawPrivacySnapshot
-import io.github.huai_tian.behaveyourself.core.SensorType
+import io.github.huai_tian.guesswhat.core.RawPrivacySnapshot
+import io.github.huai_tian.guesswhat.core.SensorType
 import rikka.shizuku.Shizuku
 import rikka.shizuku.ShizukuBinderWrapper
 import rikka.shizuku.SystemServiceHelper

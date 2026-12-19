@@ -1,10 +1,10 @@
-package io.github.huai_tian.behaveyourself.core
+package io.github.huai_tian.guesswhat.core
 
 import android.content.Context
 import android.hardware.SensorPrivacyManager
 import android.os.Build
 import android.os.Process
-import io.github.huai_tian.behaveyourself.shizuku.ShizukuShellClient
+import io.github.huai_tian.guesswhat.shizuku.ShizukuShellClient
 
 data class RawPrivacySnapshot(
     val usersExitCode: Int,

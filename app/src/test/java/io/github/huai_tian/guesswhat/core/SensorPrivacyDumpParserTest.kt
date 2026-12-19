@@ -1,4 +1,4 @@
-package io.github.huai_tian.behaveyourself.core
+package io.github.huai_tian.guesswhat.core
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

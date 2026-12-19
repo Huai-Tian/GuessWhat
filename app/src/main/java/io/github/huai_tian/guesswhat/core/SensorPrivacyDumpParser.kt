@@ -1,4 +1,4 @@
-package io.github.huai_tian.behaveyourself.core
+package io.github.huai_tian.guesswhat.core
 
 /**
  * Pure, stateless parser and aggregator for `pm list users` and `dumpsys sensor_privacy`.
